@@ -1,0 +1,2 @@
+Opcional: coloque aqui caixa.jpg, computador.jpg, loja.jpg, operador.jpg, painel.jpg.
+Elas substituem automaticamente as ilustracoes na secao "Conheca o sistema" (rode npm run build).
